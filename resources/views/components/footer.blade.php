@@ -5,6 +5,7 @@
             <x-brand />
             <p>Seleccionamos y potenciamos el talento de las organizaciones en todo Chile.</p>
             <a href="mailto:{{ config('site.contact_email') }}">{{ config('site.contact_email') }}</a>
+            <address>Los Canelos 79, oficina 12 B.<br>San Pedro de la Paz, Concepción, Chile.</address>
         </div>
         <nav aria-label="Empresa">
             <h3>Empresa</h3>

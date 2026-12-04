@@ -6,7 +6,7 @@ return [
     | Correo que recibe los mensajes del formulario de contacto y que se
     | muestra en el sitio.
     */
-    'contact_email' => env('SITE_CONTACT_EMAIL', 'contacto@adconsulting.cl'),
+    'contact_email' => env('SITE_CONTACT_EMAIL', 'ariela.dymensztain@adconsulting.cl'),
 
     /*
     | Contraseña del panel /admin. Sin valor, el panel no permite ingresar.

@@ -181,7 +181,8 @@
 .footer-directory{display:grid;grid-template-columns:1.4fr .9fr 1.3fr 1fr;gap:65px;padding:80px 0 95px}
 .footer-directory .footer-intro .brand svg{width:110px;height:60px}
 .footer-intro p{color:#c4c5c7;font-size:18px;line-height:1.7;margin:30px 0 22px;max-width:340px}
-.footer-intro>a:last-child{font-weight:700;overflow-wrap:anywhere}
+.footer-intro>a{font-weight:700;overflow-wrap:anywhere}
+.footer-intro address{font-style:normal;color:#c4c5c7;font-size:18px;line-height:1.7;margin-top:18px}
 .footer-directory nav{display:flex;flex-direction:column;align-items:flex-start;gap:17px}
 .footer-directory h3{font-size:18px;letter-spacing:.14em;text-transform:uppercase;color:var(--primary);margin:0 0 12px}
 .footer-directory nav a{font-size:18px;font-weight:500;color:#c4c5c7;line-height:1.5;transition:color .3s,transform .3s}
